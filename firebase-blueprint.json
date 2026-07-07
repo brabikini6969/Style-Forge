@@ -1,0 +1,23 @@
+{
+  "collections": {
+    "products": {
+      "id": "string",
+      "name": "string",
+      "description": "string",
+      "price": "number",
+      "category": "string",
+      "imageUrl": "string",
+      "stock": "number",
+      "sizes": "array"
+    },
+    "orders": {
+      "id": "string",
+      "customerName": "string",
+      "email": "string",
+      "items": "array",
+      "total": "number",
+      "status": "string",
+      "createdAt": "timestamp"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Style Forge",
+  "description": "A premium, minimal e-commerce and management platform for personal clothing brands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
